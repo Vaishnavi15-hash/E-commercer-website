@@ -1,0 +1,146 @@
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff; /* White text by default */
+}
+
+body, html {
+    background-color: #000000; /* Black background */
+    min-height: 100vh;
+}
+
+/* Wrapper */
+.main-wrapper {
+    background-color: #000000;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    font-weight: 800;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 16px;
+    background-color: #1e1e1e; /* Dark gray button */
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 25px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Button group */
+.btn-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Input fields */
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ffffff;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+input::placeholder {
+    color: #bbbbbb;
+}
+
+input:focus {
+    border-color: #ffffff;
+}
+
+/* Product card wrapper */
+.product-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Product card */
+.product-card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.catprice-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.product-price {
+    font-weight: 700;
+}
+
+/* Cart section */
+.cart-section {
+    margin-top: 50px;
+    border-top: 1px solid #333333;
+    padding-top: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+hr {
+    border: 0.5px solid #333333;
+    margin: 15px 0;
+}
